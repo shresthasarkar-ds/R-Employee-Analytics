@@ -1,0 +1,4 @@
+"Variable_1","Variable_2","Correlation"
+"salary","years_of_service",-0.0229041748302882
+"age","years_of_service",-0.00759955299109639
+"age","salary",-0.0048845693244084

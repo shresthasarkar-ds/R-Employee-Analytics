@@ -1,0 +1,2 @@
+"Test_Name","Variables","Chi_Square","Degrees_of_Freedom","P_Value","Minimum_Expected_Frequency","Decision"
+"Pearson Chi-square Test","Gender vs Job Title",3.20962990688817,5,0.667703117893408,19.5,"Fail to reject H0"

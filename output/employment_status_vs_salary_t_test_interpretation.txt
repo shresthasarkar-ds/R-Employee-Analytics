@@ -1,0 +1,9 @@
+Independent Samples t-test: Employment Status vs Salary
+
+Active employee mean salary: 53099.55
+Former employee mean salary: 53965.95
+t-statistic: -0.7119
+Degrees of freedom: 282.76
+p-value: 0.4771
+
+Conclusion: There is insufficient statistical evidence of a significant difference in average salaries between Active and Former employees.

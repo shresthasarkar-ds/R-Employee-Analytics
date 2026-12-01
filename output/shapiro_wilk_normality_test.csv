@@ -1,0 +1,2 @@
+"Test_Name","Variable","W_Statistic","P_Value","Decision"
+"Shapiro-Wilk Normality Test","ANOVA Residuals",0.928747761145626,2.18197180864795e-21,"Reject H0 - Residuals are not normally distributed"

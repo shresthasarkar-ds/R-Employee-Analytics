@@ -1,0 +1,7 @@
+"Test_No","Statistical_Test","Variables","Test_Statistic","P_Value","Decision","Business_Finding"
+1,"Independent Samples t-test","Gender vs Salary",1.2872,0.1984,"Fail to reject H0","No statistically significant salary difference between female and male employees."
+2,"Independent Samples t-test","Employment Status vs Salary",-0.71188,0.4771,"Fail to reject H0","No statistically significant salary difference between active and former employees."
+3,"Welch One-way ANOVA","Salary vs Job Title",19.831,2.2e-16,"Reject H0","Average salary differs significantly across job-title categories."
+4,"Correlation Analysis","Age at Joining vs Salary",0.01155606,0.7151189,"Fail to reject H0","No statistically significant correlation between age at joining and salary."
+5,"Chi-square Test","Gender vs Job Title",3.2096,0.6677,"Fail to reject H0","No statistically significant association between gender and job title."
+6,"Chi-square Test","Employment Status vs Gender",1.1954,0.2742,"Fail to reject H0","No statistically significant association between gender and employment status."

@@ -1,0 +1,9 @@
+Independent Samples t-test: Gender vs Salary
+
+Female average salary: 54010.76
+Male average salary: 52798.19
+t-statistic: 1.2872
+Degrees of freedom: 818.52
+p-value: 0.1984
+
+Conclusion: There is insufficient statistical evidence of a significant difference in average salaries between male and female employees.

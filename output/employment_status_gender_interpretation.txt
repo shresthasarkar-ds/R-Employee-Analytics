@@ -1,0 +1,10 @@
+Statistical Test 6: Employment Status vs Gender
+
+Test: Pearson Chi-square Test with Yates Correction
+Chi-square statistic: 1.1954
+Degrees of freedom: 1
+P-value: 0.2742
+Minimum expected frequency: 77.22
+Bias-adjusted Cramer's V: 0.02
+
+Conclusion: There is insufficient statistical evidence of an association between gender and employment status.

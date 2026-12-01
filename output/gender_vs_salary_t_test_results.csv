@@ -1,0 +1,2 @@
+"Test_Name","Comparison","Test_Method","T_Statistic","Degrees_of_Freedom","P_Value","Confidence_Level","CI_Lower","CI_Upper","Female_Mean","Male_Mean","Decision"
+"Independent Samples t-test","Gender vs Salary","Welch Two Sample t-test",1.28723114509959,818.520126528372,0.198377605688844,0.95,-636.448747948582,3061.59334651942,54010.7641025641,52798.1918032787,"Fail to reject H0"

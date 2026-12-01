@@ -1,0 +1,9 @@
+Statistical Test 4: Age at Joining vs Salary
+
+Pearson Correlation: 0.01156
+Pearson P-value: 0.7151
+
+Spearman Correlation: 0.01597
+Spearman P-value: 0.6139
+
+Conclusion: Both correlation tests indicate an extremely weak positive association. There is insufficient statistical evidence of a significant relationship between age at joining and salary.

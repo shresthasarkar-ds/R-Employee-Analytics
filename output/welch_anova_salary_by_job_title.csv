@@ -1,0 +1,2 @@
+"Test_Name","Comparison","F_Statistic","Numerator_DF","Denominator_DF","P_Value","Decision"
+"Welch One-way ANOVA","Salary vs Job Title",19.8312102082104,5,243.835779674396,1.41273314520813e-16,"Reject H0"

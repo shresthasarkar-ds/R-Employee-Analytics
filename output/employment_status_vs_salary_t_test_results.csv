@@ -1,0 +1,2 @@
+"Test_Name","Comparison","Test_Method","T_Statistic","Degrees_of_Freedom","P_Value","Confidence_Level","CI_Lower","CI_Upper","Active_Mean","Former_Mean","Decision"
+"Independent Samples t-test","Employment Status vs Salary","Welch Two Sample t-test",-0.711877330277109,282.757507945563,0.477127661207623,0.95,-3262.06280804912,1529.2585812424,53099.5473815461,53965.9494949495,"Fail to reject H0"

@@ -1,0 +1,7 @@
+Games-Howell Post-hoc Test: Salary vs Job Title
+
+Total pairwise comparisons: 15
+Significant comparisons: 8
+Non-significant comparisons: 7
+
+Conclusion: Eight out of fifteen pairwise comparisons show statistically significant salary differences at the 5% level.

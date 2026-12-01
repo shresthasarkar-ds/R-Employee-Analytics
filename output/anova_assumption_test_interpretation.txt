@@ -1,0 +1,13 @@
+ANOVA Assumption Tests: Salary vs Job Title
+
+1. Shapiro-Wilk Normality Test
+W Statistic: 0.92875
+P-value: < 2.22e-16
+Conclusion: Residuals deviate significantly from normality.
+
+2. Levene's Test for Homogeneity of Variance
+F Statistic: 17.8954
+P-value: < 2.22e-16
+Conclusion: Equal variance assumption is violated.
+
+Overall: Welch's ANOVA is preferred because it does not assume equal population variances.

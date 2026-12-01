@@ -1,0 +1,10 @@
+Statistical Test 5: Gender vs Job Title
+
+Test: Pearson Chi-square Test of Independence
+Chi-square statistic: 3.2096
+Degrees of freedom: 5
+P-value: 0.6677
+Unadjusted Cramer's V: 0.0567
+Minimum expected frequency: 19.5
+
+Conclusion: There is insufficient statistical evidence of an association between gender and job title.

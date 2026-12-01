@@ -1,0 +1,35 @@
+EMPLOYEE ANALYTICS USING R
+EXPLORATORY DATA ANALYSIS FINDINGS
+====================================
+
+1. DATASET OVERVIEW
+Total Employees: 1000
+Total Variables: 10
+Missing Values: 0
+Duplicate Records: 0
+
+2. EMPLOYEE DEMOGRAPHICS
+Female employees represent 39% of the dataset.
+Male employees represent 61% of the dataset.
+Engineers form the largest job-title group.
+Active employees represent 80.2% of the dataset.
+
+3. SALARY ANALYSIS
+Average Salary: 53271.1
+Median Salary: 48585
+Maximum Salary: 106905
+Salary Outliers: 9
+
+4. AGE ANALYSIS
+Average Age at Joining: 41.9
+Minimum Age: 22
+Maximum Age: 56
+
+5. CORRELATION ANALYSIS
+Age and Salary Correlation: 0.0116
+
+6. OVERALL FINDINGS
+Salary varies across job-title categories.
+Female and male employees have different observed salary averages.
+Active and former employees have relatively similar salary averages.
+Age at joining has a very weak correlation with salary.
